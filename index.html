@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hair Couture Kenya | Kenya's Top Luxury Hair Extensions Salon</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose:       #C4857A;
+    --rose-dark:  #9E5E54;
+    --rose-mid:   #D4968B;
+    --rose-pale:  #F5E8E5;
+    --blush:      #EDD5CC;
+    --blush-deep: #E0B8AE;
+    --cream:      #FBF7F2;
+    --warm-white: #FFF9F5;
+    --champagne:  #F0E0D0;
+    --brown:      #5C3D30;
+    --brown-mid:  #7A5244;
+    --muted:      #A08070;
+    --white:      #FFFFFF;
+    --dark:       #2A1810;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--warm-white);
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+
+  /* ===== NAV ===== */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 200;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4rem;
+    background: rgba(255,249,245,0.96);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(196,133,122,0.15);
+  }
+
+  .logo {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logo-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.45rem;
+    font-weight: 500;
+    font-style: italic;
+    color: var(--brown);
+    letter-spacing: 0.04em;
+    line-height: 1;
+  }
+
+  .logo-name span { color: var(--rose); }
+
+  .logo-sub {
+    font-size: 0.52rem;
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 1px;
+  }
+
+  .nav-links { display: flex; gap: 2.2rem; list-style: none; align-items: center; }
+
+  .nav-links a {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brown-mid);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--rose); }
+
+  .nav-book {
+    background: var(--rose) !important;
+    color: var(--white) !important;
+    padding: 0.6rem 1.6rem !important;
+    font-weight: 600 !important;
+    border-radius: 30px !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-book:hover { background: var(--rose-dark) !important; }
+
+  /* ===== HERO ===== */
+  .hero {
+    margin-top: 70px;
+    min-height: calc(100vh - 70px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--warm-white);
+    overflow: hidden;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5rem 4rem 5rem 5rem;
+    position: relative;
+  }
+
+  /* Soft decorative circle behind text */
+  .hero-left::before {
+    content: '';
+    position: absolute;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(237,213,204,0.4) 0%, transparent 65%);
+    left: -150px; top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .hero-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--rose-pale);
+    border: 1px solid rgba(196,133,122,0.2);
+    color: var(--rose-dark);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+    width: fit-content;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 5.2rem;
+    font-weight: 300;
+    line-height: 1.02;
+    color: var(--brown);
+    letter-spacing: -0.01em;
+    margin-bottom: 1.8rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero h1 .italic { font-style: italic; color: var(--rose); display: block; }
+  .hero h1 .light { color: var(--blush-deep); }
+
+  .hero-desc {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.95;
+    max-width: 400px;
+    margin-bottom: 2.5rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+  }
+
+  .btn-rose {
+    background: var(--rose);
+    color: var(--white);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+
+  .btn-rose:hover { background: var(--rose-dark); transform: translateY(-1px); }
+
+  .btn-outline-rose {
+    border: 1.5px solid var(--blush-deep);
+    color: var(--brown-mid);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+
+  .btn-outline-rose:hover { background: var(--rose-pale); border-color: var(--rose-mid); }
+
+  .hero-stats {
+    display: flex;
+    gap: 2.5rem;
+    margin-top: 3rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--champagne);
+    position: relative;
+    z-index: 1;
+  }
+
+  .stat-n {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 500;
+    color: var(--rose);
+    line-height: 1;
+  }
+
+  .stat-l {
+    font-size: 0.6rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 0.3rem;
+  }
+
+  /* Hero right — warm collage */
+  .hero-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 60% 40%;
+    gap: 4px;
+    background: var(--champagne);
+  }
+
+  .hi { background-size: cover; background-position: center; }
+
+  .hi-1 {
+    background-image: url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=85');
+    grid-row: span 2;
+  }
+
+  .hi-2 { background-image: url('https://images.unsplash.com/photo-1519735777090-ec97162dc266?w=400&q=80'); }
+
+  .hi-3 {
+    background: var(--blush);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    text-align: center;
+    gap: 0.4rem;
+  }
+
+  .hi-3-big {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--rose-dark);
+    line-height: 1;
+  }
+
+  .hi-3-sub {
+    font-size: 0.55rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--rose-dark);
+    opacity: 0.6;
+  }
+
+  /* ===== MARQUEE ===== */
+  .marquee {
+    background: var(--blush);
+    padding: 0.8rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+    border-top: 1px solid rgba(196,133,122,0.2);
+    border-bottom: 1px solid rgba(196,133,122,0.2);
+  }
+
+  .mq {
+    display: inline-block;
+    animation: mq 30s linear infinite;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--rose-dark);
+  }
+
+  .mq .sep { color: rgba(158,94,84,0.4); margin: 0 1.5rem; }
+
+  @keyframes mq {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* ===== SECTIONS ===== */
+  .kicker {
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--rose);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .kicker::before {
+    content: '';
+    display: block;
+    width: 1.5rem; height: 1px;
+    background: var(--rose);
+  }
+
+  .sec-h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--brown);
+    max-width: 520px;
+    margin-bottom: 1rem;
+  }
+
+  .sec-h2 em { font-style: italic; color: var(--rose); }
+
+  .sec-body {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.95;
+    max-width: 480px;
+  }
+
+  /* ===== EXTENSIONS ===== */
+  .ext-section { padding: 7rem 5rem; background: var(--white); }
+
+  .ext-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 4rem;
+  }
+
+  .ext-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  .ext {
+    background: var(--warm-white);
+    border: 1px solid rgba(196,133,122,0.1);
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    transition: all 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ext:hover {
+    background: var(--rose-pale);
+    border-color: rgba(196,133,122,0.3);
+    transform: translateY(-3px);
+  }
+
+  .ext.featured {
+    background: var(--rose);
+    border-color: var(--rose);
+    grid-column: span 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+    padding: 3rem;
+  }
+
+  .ext.featured .ext-num { color: rgba(255,255,255,0.15); }
+  .ext.featured .ext-name { color: var(--white); }
+  .ext.featured .ext-line { background: rgba(255,255,255,0.4); }
+  .ext.featured .ext-desc { color: rgba(255,255,255,0.7); }
+
+  .ext-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(196,133,122,0.1);
+    line-height: 1;
+    margin-bottom: 0.8rem;
+  }
+
+  .ext-emoji { font-size: 1.6rem; display: block; margin-bottom: 0.8rem; }
+
+  .ext-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--brown);
+    margin-bottom: 0.4rem;
+  }
+
+  .ext-line {
+    width: 1.5rem; height: 1px;
+    background: var(--rose-mid);
+    margin-bottom: 0.8rem;
+    opacity: 0.5;
+  }
+
+  .ext-desc {
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+
+  /* ===== WIGS ===== */
+  .wigs-section {
+    padding: 7rem 5rem;
+    background: var(--rose-pale);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7rem;
+    align-items: center;
+  }
+
+  .wigs-imgs {
+    position: relative;
+    height: 580px;
+  }
+
+  .wigs-main {
+    position: absolute;
+    top: 0; left: 0;
+    width: 72%; height: 80%;
+    background: url('https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&q=80') center/cover;
+    border-radius: 16px;
+  }
+
+  .wigs-accent {
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 52%; height: 50%;
+    background: url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80') center/cover;
+    border-radius: 12px;
+    border: 4px solid var(--rose-pale);
+  }
+
+  .wigs-badge {
+    position: absolute;
+    top: 50%; left: 55%;
+    transform: translate(-50%, -50%);
+    background: var(--rose);
+    width: 90px; height: 90px;
+    border-radius: 50%;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    z-index: 3;
+    border: 4px solid var(--rose-pale);
+  }
+
+  .wigs-badge-t {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.72rem;
+    font-style: italic;
+    color: var(--white);
+    line-height: 1.4;
+  }
+
+  .wig-types {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+    margin-top: 2.5rem;
+  }
+
+  .wig-type {
+    background: var(--white);
+    border: 1px solid rgba(196,133,122,0.15);
+    border-radius: 12px;
+    padding: 1.2rem;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .wig-type:hover { border-color: var(--rose-mid); transform: translateY(-2px); }
+
+  .wt-name { font-size: 0.78rem; font-weight: 600; color: var(--brown); margin-bottom: 0.2rem; }
+  .wt-desc { font-size: 0.7rem; font-weight: 300; color: var(--muted); line-height: 1.5; }
+
+  /* ===== BUNDLES ===== */
+  .bundles-section { padding: 7rem 5rem; background: var(--cream); }
+
+  .bundles-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 4rem;
+  }
+
+  .bundle {
+    background: var(--white);
+    border: 1px solid rgba(196,133,122,0.1);
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    transition: all 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bundle::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--rose-mid);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+    border-radius: 16px 16px 0 0;
+  }
+
+  .bundle:hover::before { transform: scaleX(1); }
+  .bundle:hover { transform: translateY(-3px); border-color: rgba(196,133,122,0.25); }
+
+  .bundle-emoji { font-size: 1.8rem; display: block; margin-bottom: 0.8rem; }
+
+  .bundle-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--brown);
+    margin-bottom: 0.3rem;
+  }
+
+  .bundle-tag {
+    display: inline-block;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--rose);
+    background: var(--rose-pale);
+    padding: 0.2rem 0.6rem;
+    border-radius: 10px;
+    margin-bottom: 0.7rem;
+  }
+
+  .bundle-desc { font-size: 0.78rem; font-weight: 300; color: var(--muted); line-height: 1.75; }
+
+  /* ===== CTA STRIP ===== */
+  .cta-strip {
+    background: var(--rose);
+    padding: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-strip::before {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+    right: -50px; top: -100px;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .cta-strip h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1.1;
+    max-width: 500px;
+  }
+
+  .cta-strip h2 em { font-style: italic; font-weight: 300; color: var(--blush); }
+
+  .cta-actions { display: flex; gap: 1rem; flex-shrink: 0; flex-wrap: wrap; }
+
+  .btn-white {
+    background: var(--white);
+    color: var(--rose-dark);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background 0.2s;
+    display: inline-block;
+  }
+
+  .btn-white:hover { background: var(--cream); }
+
+  .btn-ghost-white {
+    border: 2px solid rgba(255,255,255,0.4);
+    color: var(--white);
+    padding: 0.9rem 2.2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+
+  .btn-ghost-white:hover { border-color: rgba(255,255,255,0.8); }
+
+  /* ===== LOCATIONS ===== */
+  .locations-section { padding: 7rem 5rem; background: var(--white); }
+
+  .loc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .loc {
+    background: var(--warm-white);
+    border: 1.5px solid rgba(196,133,122,0.12);
+    border-radius: 20px;
+    padding: 3rem 2.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.25s;
+  }
+
+  .loc:hover { border-color: var(--rose-mid); transform: translateY(-3px); }
+
+  .loc-num {
+    position: absolute;
+    top: 1.5rem; right: 2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 6rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(196,133,122,0.07);
+    line-height: 1;
+  }
+
+  .loc-tag {
+    display: inline-block;
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--rose);
+    background: var(--rose-pale);
+    padding: 0.25rem 0.8rem;
+    border-radius: 12px;
+    margin-bottom: 1.2rem;
+  }
+
+  .loc-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 500;
+    color: var(--brown);
+    margin-bottom: 0.8rem;
+    line-height: 1.2;
+  }
+
+  .loc-addr { font-size: 0.82rem; font-weight: 300; color: var(--muted); line-height: 1.8; margin-bottom: 1rem; }
+
+  .loc-tel { font-size: 0.9rem; font-weight: 600; color: var(--rose); text-decoration: none; }
+  .loc-tel:hover { color: var(--rose-dark); }
+
+  .loc-hours { margin-top: 0.4rem; font-size: 0.72rem; color: var(--muted); }
+
+  /* ===== BOOKING ===== */
+  .booking-section {
+    padding: 7rem 5rem;
+    background: var(--rose-pale);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7rem;
+    align-items: start;
+  }
+
+  .c-list { display: flex; flex-direction: column; gap: 1.5rem; margin-top: 2rem; }
+
+  .c-row { display: flex; gap: 1.2rem; align-items: flex-start; }
+
+  .c-icon {
+    width: 44px; height: 44px;
+    background: var(--rose-pale);
+    border: 1px solid rgba(196,133,122,0.2);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+  }
+
+  .c-lbl { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--rose); margin-bottom: 0.2rem; }
+  .c-val { font-size: 0.88rem; font-weight: 400; color: var(--brown-mid); }
+  .c-val a { color: var(--brown-mid); text-decoration: none; }
+  .c-val a:hover { color: var(--rose); }
+
+  .soc-row { display: flex; gap: 0.75rem; margin-top: 2rem; }
+
+  .soc {
+    width: 42px; height: 42px;
+    border: 1.5px solid rgba(196,133,122,0.25);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--rose);
+    background: var(--white);
+    transition: all 0.2s;
+  }
+
+  .soc:hover { background: var(--rose); color: var(--white); border-color: var(--rose); }
+
+  .f-group { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; }
+  .f-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .f-lbl { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+
+  .f-input, .f-select, .f-textarea {
+    background: var(--white);
+    border: 1.5px solid rgba(196,133,122,0.15);
+    padding: 0.88rem 1rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: var(--dark);
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .f-input::placeholder, .f-textarea::placeholder { color: rgba(160,128,112,0.5); }
+  .f-input:focus, .f-select:focus, .f-textarea:focus { border-color: var(--rose); }
+  .f-textarea { resize: vertical; min-height: 100px; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: var(--brown);
+    padding: 5rem 5rem 2.5rem;
+  }
+
+  .f-top {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr 1fr;
+    gap: 4rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 2rem;
+  }
+
+  .f-logo-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+  }
+
+  .f-logo-name span { color: var(--blush); }
+
+  .f-motto {
+    font-size: 0.58rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(240,224,208,0.4);
+    margin-bottom: 1rem;
+  }
+
+  .f-desc { font-size: 0.78rem; font-weight: 300; color: rgba(240,224,208,0.3); line-height: 1.85; max-width: 240px; }
+
+  .f-head { font-size: 0.58rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--blush); margin-bottom: 1.2rem; }
+  .f-list { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+  .f-list a { font-size: 0.8rem; font-weight: 300; color: rgba(240,224,208,0.3); text-decoration: none; transition: color 0.2s; }
+  .f-list a:hover { color: var(--blush); }
+
+  .f-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.7rem;
+    color: rgba(240,224,208,0.2);
+  }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-left > * { opacity: 0; animation: fadeUp 0.65s ease forwards; }
+  .hero-kicker  { animation-delay: 0.05s; }
+  .hero h1      { animation-delay: 0.2s; }
+  .hero-desc    { animation-delay: 0.35s; }
+  .hero-actions { animation-delay: 0.5s; }
+  .hero-stats   { animation-delay: 0.65s; }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 900px) {
+    nav { padding: 0 1.5rem; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; }
+    .hero-left { padding: 3rem 2rem; }
+    .hero h1 { font-size: 3.2rem; }
+    .hero-right { height: 280px; }
+    .ext-section, .bundles-section, .locations-section, .booking-section { padding: 4rem 2rem; }
+    .wigs-section { grid-template-columns: 1fr; padding: 4rem 2rem; gap: 3rem; }
+    .wigs-imgs { height: 320px; }
+    .ext-header { grid-template-columns: 1fr; gap: 1.5rem; }
+    .ext-grid { grid-template-columns: 1fr; }
+    .ext.featured { grid-column: span 1; grid-template-columns: 1fr; gap: 0; }
+    .bundles-grid { grid-template-columns: 1fr 1fr; }
+    .loc-grid { grid-template-columns: 1fr; }
+    .booking-section { grid-template-columns: 1fr; gap: 3rem; }
+    .cta-strip { padding: 3rem 2rem; }
+    .cta-strip h2 { font-size: 2rem; }
+    .f-top { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">
+    <div class="logo-name"><span>Hair</span> Couture Kenya</div>
+    <div class="logo-sub">Kenya's Top Luxury Hair Extensions Salon</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#extensions">Extensions</a></li>
+    <li><a href="#wigs">Wigs</a></li>
+    <li><a href="#bundles">Bundles</a></li>
+    <li><a href="#locations">Locations</a></li>
+    <li><a href="#booking" class="nav-book">Book Now 💕</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-kicker">🌸 Kenya's #1 Luxury Hair Salon</div>
+    <h1>
+      Your Best
+      <span class="italic">Hair Day.</span>
+      <span class="light">Every Day.</span>
+    </h1>
+    <p class="hero-desc">Nairobi's premier destination for luxury hair extensions, wigs and bundles. Expertly installed Remy double drawn hair — seamless, natural and stunning. Two branches across Nairobi.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/254725053896?text=Hi!%20I'd%20like%20to%20book%20an%20appointment%20at%20Hair%20Couture%20Kenya%20%F0%9F%92%95" target="_blank" class="btn-rose">Book Now 💕</a>
+      <a href="#extensions" class="btn-outline-rose">Explore Services</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-n">53K</div>
+        <div class="stat-l">Instagram Followers</div>
+      </div>
+      <div>
+        <div class="stat-n">2</div>
+        <div class="stat-l">Nairobi Branches</div>
+      </div>
+      <div>
+        <div class="stat-n">Remy</div>
+        <div class="stat-l">Double Drawn Hair</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hi hi-1"></div>
+    <div class="hi hi-2"></div>
+    <div class="hi-3">
+      <div class="hi-3-big">HC</div>
+      <div class="hi-3-sub">Luxury<br>Extensions</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="mq">
+    Microlinks <span class="sep">✿</span> Brazilian Knots <span class="sep">✿</span> Braidless Weaving <span class="sep">✿</span> Nano-Ring Extensions <span class="sep">✿</span> Tape-In Extensions <span class="sep">✿</span> Keratin Tip Extensions <span class="sep">✿</span> Luxury Wigs <span class="sep">✿</span> Hair Bundles <span class="sep">✿</span> CBD Branch <span class="sep">✿</span> Kileleshwa Branch <span class="sep">✿</span>
+    Microlinks <span class="sep">✿</span> Brazilian Knots <span class="sep">✿</span> Braidless Weaving <span class="sep">✿</span> Nano-Ring Extensions <span class="sep">✿</span> Tape-In Extensions <span class="sep">✿</span> Keratin Tip Extensions <span class="sep">✿</span> Luxury Wigs <span class="sep">✿</span> Hair Bundles <span class="sep">✿</span> CBD Branch <span class="sep">✿</span> Kileleshwa Branch <span class="sep">✿</span>
+  </div>
+</div>
+
+<!-- EXTENSIONS -->
+<section class="ext-section" id="extensions">
+  <div class="ext-header">
+    <div>
+      <div class="kicker">Hair Extensions</div>
+      <h2 class="sec-h2">Every Method.<br><em>Perfected.</em></h2>
+    </div>
+    <p class="sec-body">Six expert extension techniques using only 100% Remy double drawn hair. No damage to your natural hair — just beautiful, seamless length and volume by trained specialists. Open daily, appointments and walk-ins welcome.</p>
+  </div>
+
+  <div class="ext-grid">
+    <!-- Featured microlinks -->
+    <div class="ext featured">
+      <div>
+        <div class="ext-num">01</div>
+        <span class="ext-emoji">✨</span>
+        <div class="ext-name">Microlinks</div>
+        <div class="ext-line"></div>
+        <p class="ext-desc">Kenya's most popular extension method. Tiny silicone-lined beads attach individual strands to your natural hair — no glue, no heat, no braiding. Completely seamless, lasts 3–6 months. Natural movement and endless styling versatility.</p>
+      </div>
+      <div>
+        <div class="ext-num" style="opacity:0">—</div>
+        <br><br>
+        <p class="ext-desc">Perfect for all hair textures. The most undetectable extension method available — nobody will know they're extensions unless you tell them. Book your Microlinks appointment today.</p>
+      </div>
+      <div>
+        <div class="ext-num" style="opacity:0">—</div>
+        <br><br>
+        <a href="https://wa.me/254725053896?text=Hi!%20I'd%20like%20to%20book%20Microlinks%20at%20Hair%20Couture%20Kenya" target="_blank" class="btn-white" style="font-size:0.72rem;letter-spacing:0.1em;display:inline-block;">Book Microlinks →</a>
+      </div>
+    </div>
+
+    <div class="ext">
+      <div class="ext-num">02</div>
+      <span class="ext-emoji">💫</span>
+      <div class="ext-name">Brazilian Knots</div>
+      <div class="ext-line"></div>
+      <p class="ext-desc">Seamless, natural-looking method using tiny knots. Creates zero tension on the scalp for maximum comfort. Low maintenance, lasts 2–3 months.</p>
+    </div>
+    <div class="ext">
+      <div class="ext-num">03</div>
+      <span class="ext-emoji">🌿</span>
+      <div class="ext-name">Braidless Weaving</div>
+      <div class="ext-line"></div>
+      <p class="ext-desc">No braids, no cornrows — weft extensions applied using a beaded row method. Perfect for fine hair. Protective and completely natural-looking.</p>
+    </div>
+    <div class="ext">
+      <div class="ext-num">04</div>
+      <span class="ext-emoji">💍</span>
+      <div class="ext-name">Nano-Ring Extensions</div>
+      <div class="ext-line"></div>
+      <p class="ext-desc">Ultra-small nano rings — virtually invisible. Individual strands attached via tiny copper rings lined with silicone. Ideal for fine hair textures.</p>
+    </div>
+    <div class="ext">
+      <div class="ext-num">05</div>
+      <span class="ext-emoji">🎀</span>
+      <div class="ext-name">Tape-In Extensions</div>
+      <div class="ext-line"></div>
+      <p class="ext-desc">Thin wefts attached using medical-grade tape. Flat, natural finish. Quick to install, reusable and very cost-effective for a luxury look.</p>
+    </div>
+    <div class="ext">
+      <div class="ext-num">06</div>
+      <span class="ext-emoji">⭐</span>
+      <div class="ext-name">Keratin Tip Extensions</div>
+      <div class="ext-line"></div>
+      <p class="ext-desc">Individual strands bonded using keratin protein. Creates the most natural look and feel. Long-lasting and blends invisibly with all hair textures.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WIGS -->
+<section class="wigs-section" id="wigs">
+  <div class="wigs-imgs">
+    <div class="wigs-main"></div>
+    <div class="wigs-accent"></div>
+    <div class="wigs-badge">
+      <div class="wigs-badge-t">Full Lace<br>Luxury<br>Units</div>
+    </div>
+  </div>
+  <div>
+    <div class="kicker">Luxury Wigs</div>
+    <h2 class="sec-h2">Wig Units That<br><em>Turn Heads.</em></h2>
+    <p class="sec-body" style="margin-bottom:2rem;">Our luxury wig collection features full lace units and scalp illusion technology. Every unit is crafted from 100% human hair for the most undetectable, natural-looking finish possible. Also available from our sister brand <strong style="color:var(--rose);">@couturewigs_ke</strong>.</p>
+    <div class="wig-types">
+      <div class="wig-type">
+        <div class="wt-name">Full Lace Luxury Wigs</div>
+        <p class="wt-desc">Part anywhere — the most natural finish</p>
+      </div>
+      <div class="wig-type">
+        <div class="wt-name">Scalp Illusion Lace</div>
+        <p class="wt-desc">Completely undetectable hairline</p>
+      </div>
+      <div class="wig-type">
+        <div class="wt-name">Lace Closure 5×5</div>
+        <p class="wt-desc">Natural-looking with styling versatility</p>
+      </div>
+      <div class="wig-type">
+        <div class="wt-name">13×4 Lace Frontal</div>
+        <p class="wt-desc">Full frontal coverage, ear to ear</p>
+      </div>
+    </div>
+    <a href="https://instagram.com/couturewigs_ke" target="_blank" class="btn-outline-rose" style="margin-top:2rem; display:inline-block;">Shop Wigs — @couturewigs_ke 🌸</a>
+  </div>
+</section>
+
+<!-- BUNDLES -->
+<section class="bundles-section" id="bundles">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:end;">
+    <div>
+      <div class="kicker">Hair Bundles</div>
+      <h2 class="sec-h2">Premium <em>Remy</em><br>Hair Bundles</h2>
+    </div>
+    <p class="sec-body">100% Remy double drawn human hair bundles — the most premium quality available. Choose your texture and pair with our lace frontals or closures for the ultimate finish.</p>
+  </div>
+
+  <div class="bundles-grid">
+    <div class="bundle">
+      <span class="bundle-emoji">🦴</span>
+      <div class="bundle-name">Bone Straight</div>
+      <span class="bundle-tag">Most Popular</span>
+      <p class="bundle-desc">Pin-straight, glossy and ultra-sleek. The most requested bundle texture in Kenya. Silky smooth with a mirror-like finish.</p>
+    </div>
+    <div class="bundle">
+      <span class="bundle-emoji">🌊</span>
+      <div class="bundle-name">Body Wave</div>
+      <span class="bundle-tag">Versatile</span>
+      <p class="bundle-desc">Loose, flowing waves that add volume and movement. Styles beautifully straight or curly — extremely versatile for any occasion.</p>
+    </div>
+    <div class="bundle">
+      <span class="bundle-emoji">💧</span>
+      <div class="bundle-name">Deep Wave</div>
+      <span class="bundle-tag">Water Curl</span>
+      <p class="bundle-desc">Deep, defined spiral waves full of volume and texture. A stunning, show-stopping look also known as Water Curl.</p>
+    </div>
+    <div class="bundle">
+      <span class="bundle-emoji">🌸</span>
+      <div class="bundle-name">Romantic Curl</div>
+      <span class="bundle-tag">Water Curl</span>
+      <p class="bundle-desc">Soft, romantic spiral curls — elegant and feminine. Perfect for events, bridal looks and any occasion where you want to shine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <h2>Ready for Your<br><em>Most Beautiful Hair?</em></h2>
+  <div class="cta-actions">
+    <a href="https://wa.me/254725053896?text=Hi!%20I'd%20like%20to%20book%20at%20Hair%20Couture%20Kenya%20%F0%9F%92%95" target="_blank" class="btn-white">Book on WhatsApp 💕</a>
+    <a href="#locations" class="btn-ghost-white">Find a Branch</a>
+  </div>
+</div>
+
+<!-- LOCATIONS -->
+<section class="locations-section" id="locations">
+  <div class="kicker">Find Us</div>
+  <h2 class="sec-h2">Two Branches<br><em>in Nairobi</em></h2>
+  <p class="sec-body">Both locations are fully equipped with expert technicians. Open every day — appointments and walk-ins both welcome.</p>
+
+  <div class="loc-grid">
+    <div class="loc">
+      <div class="loc-num">01</div>
+      <span class="loc-tag">Main Branch</span>
+      <div class="loc-name">CBD — Loita Street</div>
+      <p class="loc-addr">LAP Pension Towers<br>Loita Street, Mezzanine 1<br>Nairobi CBD, Kenya</p>
+      <a href="tel:+254725053896" class="loc-tel">+254 725 053 896</a>
+      <div class="loc-hours">Open Daily · 8:00 AM – 7:00 PM</div>
+    </div>
+    <div class="loc">
+      <div class="loc-num">02</div>
+      <span class="loc-tag">Kileleshwa Branch</span>
+      <div class="loc-name">Kileleshwa — Lana Plaza</div>
+      <p class="loc-addr">Lana Plaza, 2nd Floor<br>Oloitoktok Road, Kileleshwa<br>Nairobi, Kenya</p>
+      <a href="tel:+254725053896" class="loc-tel">+254 725 053 896</a>
+      <div class="loc-hours">Open Daily · 8:00 AM – 7:00 PM</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-section" id="booking">
+  <div>
+    <div class="kicker">Book Your Visit</div>
+    <h2 class="sec-h2">Let's Create Your<br><em>Dream Hair</em></h2>
+    <p class="sec-body">Book via WhatsApp for the fastest response. Open every day 8am–7pm at both branches.</p>
+    <div class="c-list">
+      <div class="c-row">
+        <div class="c-icon">📞</div>
+        <div>
+          <div class="c-lbl">Call or WhatsApp</div>
+          <div class="c-val"><a href="tel:+254725053896">+254 725 053 896</a></div>
+        </div>
+      </div>
+      <div class="c-row">
+        <div class="c-icon">✉️</div>
+        <div>
+          <div class="c-lbl">Email</div>
+          <div class="c-val"><a href="mailto:haircoutureke1@gmail.com">haircoutureke1@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="c-row">
+        <div class="c-icon">📸</div>
+        <div>
+          <div class="c-lbl">Instagram</div>
+          <div class="c-val"><a href="https://instagram.com/haircoutureke_" target="_blank">@haircoutureke_ — 53K followers</a></div>
+        </div>
+      </div>
+      <div class="c-row">
+        <div class="c-icon">📍</div>
+        <div>
+          <div class="c-lbl">Branches</div>
+          <div class="c-val">CBD Loita St · Kileleshwa Lana Plaza</div>
+        </div>
+      </div>
+      <div class="c-row">
+        <div class="c-icon">🕐</div>
+        <div>
+          <div class="c-lbl">Hours</div>
+          <div class="c-val">Every day · 8:00 AM – 7:00 PM</div>
+        </div>
+      </div>
+    </div>
+    <div class="soc-row">
+      <a href="https://instagram.com/haircoutureke_" target="_blank" class="soc">📸</a>
+      <a href="https://facebook.com/haircouturekenya" target="_blank" class="soc">👥</a>
+      <a href="https://wa.me/254725053896" target="_blank" class="soc">💬</a>
+      <a href="https://tiktok.com/@haircoutureke" target="_blank" class="soc">🎵</a>
+    </div>
+  </div>
+
+  <div>
+    <div class="f-row2">
+      <div class="f-group">
+        <label class="f-lbl">Your Name</label>
+        <input type="text" class="f-input" placeholder="Full name">
+      </div>
+      <div class="f-group">
+        <label class="f-lbl">Phone / WhatsApp</label>
+        <input type="tel" class="f-input" placeholder="+254 ...">
+      </div>
+    </div>
+    <div class="f-group">
+      <label class="f-lbl">Service</label>
+      <select class="f-select">
+        <option value="">Select a service</option>
+        <optgroup label="Hair Extensions">
+          <option>Microlinks</option>
+          <option>Brazilian Knots</option>
+          <option>Braidless Weaving</option>
+          <option>Nano-Ring Extensions</option>
+          <option>Tape-In Extensions</option>
+          <option>Keratin Tip Extensions</option>
+        </optgroup>
+        <optgroup label="Wigs">
+          <option>Full Lace Luxury Wig</option>
+          <option>Scalp Illusion Lace Wig</option>
+          <option>Lace Closure 5×5</option>
+          <option>13×4 Lace Frontal Wig</option>
+        </optgroup>
+        <optgroup label="Hair Bundles">
+          <option>Bone Straight Bundles</option>
+          <option>Body Wave Bundles</option>
+          <option>Deep Wave Bundles</option>
+          <option>Romantic Curl Bundles</option>
+        </optgroup>
+      </select>
+    </div>
+    <div class="f-group">
+      <label class="f-lbl">Preferred Branch</label>
+      <select class="f-select">
+        <option value="">Select branch</option>
+        <option>CBD — Loita Street, LAP Pension Towers</option>
+        <option>Kileleshwa — Lana Plaza, Oloitoktok Road</option>
+      </select>
+    </div>
+    <div class="f-row2">
+      <div class="f-group">
+        <label class="f-lbl">Preferred Date</label>
+        <input type="date" class="f-input">
+      </div>
+      <div class="f-group">
+        <label class="f-lbl">Preferred Time</label>
+        <select class="f-select">
+          <option value="">Select time</option>
+          <option>Morning (8am – 11am)</option>
+          <option>Midday (11am – 2pm)</option>
+          <option>Afternoon (2pm – 5pm)</option>
+          <option>Evening (5pm – 7pm)</option>
+        </select>
+      </div>
+    </div>
+    <div class="f-group">
+      <label class="f-lbl">Inspo / Notes</label>
+      <textarea class="f-textarea" placeholder="Share your hair inspo, length, colour or any special requests 💕"></textarea>
+    </div>
+    <button class="btn-rose" style="width:100%;padding:1rem;font-size:0.75rem;text-align:center;cursor:pointer;" onclick="window.open('https://wa.me/254725053896?text=Hi!%20I%27d%20like%20to%20book%20an%20appointment%20at%20Hair%20Couture%20Kenya%20%F0%9F%92%95','_blank')">Book on WhatsApp 💕</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-top">
+    <div>
+      <div class="f-logo-name"><span>Hair</span> Couture Kenya</div>
+      <div class="f-motto">Kenya's Top Luxury Hair Extensions Salon</div>
+      <p class="f-desc">Nairobi's premier destination for luxury Remy hair extensions, wigs and bundles. CBD & Kileleshwa branches. Open daily 8am–7pm.</p>
+    </div>
+    <div>
+      <div class="f-head">Extensions</div>
+      <ul class="f-list">
+        <li><a href="#extensions">Microlinks</a></li>
+        <li><a href="#extensions">Brazilian Knots</a></li>
+        <li><a href="#extensions">Braidless Weaving</a></li>
+        <li><a href="#extensions">Nano-Ring</a></li>
+        <li><a href="#extensions">Tape-In</a></li>
+        <li><a href="#extensions">Keratin Tip</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-head">Wigs & Bundles</div>
+      <ul class="f-list">
+        <li><a href="#wigs">Full Lace Wigs</a></li>
+        <li><a href="#wigs">Scalp Illusion</a></li>
+        <li><a href="#bundles">Bone Straight</a></li>
+        <li><a href="#bundles">Body Wave</a></li>
+        <li><a href="#bundles">Deep Wave</a></li>
+        <li><a href="#bundles">Romantic Curl</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="f-head">Contact</div>
+      <ul class="f-list">
+        <li><a href="tel:+254725053896">+254 725 053 896</a></li>
+        <li><a href="mailto:haircoutureke1@gmail.com">haircoutureke1@gmail.com</a></li>
+        <li><a href="https://instagram.com/haircoutureke_">@haircoutureke_</a></li>
+        <li><a href="#">CBD · Kileleshwa</a></li>
+        <li><a href="#">Open Daily 8am–7pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <span>© 2026 Hair Couture Kenya. All rights reserved. Nairobi, Kenya.</span>
+    <span>Kenya's Top Luxury Hair Extensions Salon 💕</span>
+  </div>
+</footer>
+
+
+
+<style>
+  .wm-banner{position:fixed;top:0;left:0;right:0;z-index:10000;background:#5C3D30;border-bottom:2px solid #C4857A;color:#FBF7F2;display:flex;align-items:center;justify-content:space-between;padding:0.65rem 2.5rem;font-family:'DM Sans',sans-serif;font-size:0.75rem;box-shadow:0 2px 20px rgba(196,133,122,0.2);}
+  .wm-left{display:flex;align-items:center;gap:0.75rem;}
+  .wm-lock{background:#C4857A;color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;flex-shrink:0;}
+  .wm-banner strong{color:#EDD5CC;}
+  .wm-cta{background:#C4857A;color:#fff;padding:0.4rem 1.2rem;border-radius:20px;font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-decoration:none;white-space:nowrap;transition:background 0.2s;}
+  .wm-cta:hover{background:#9E5E54;}
+  nav{top:44px!important;}
+  .wm-layer{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden;}
+  .wm-txt{position:absolute;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;color:rgba(196,133,122,0.09);white-space:nowrap;letter-spacing:0.1em;transform:rotate(-35deg);user-select:none;}
+  .wm-tab{position:fixed;right:0;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:right center;z-index:10000;background:#C4857A;color:#fff;font-family:'DM Sans',sans-serif;font-size:0.65rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;padding:0.5rem 1.2rem;border:none;cursor:pointer;white-space:nowrap;}
+  .wm-foot{position:fixed;bottom:0;left:0;right:0;z-index:10000;background:rgba(92,61,48,0.93);backdrop-filter:blur(8px);border-top:1px solid rgba(196,133,122,0.2);color:rgba(251,247,242,0.5);font-family:'DM Sans',sans-serif;font-size:0.68rem;letter-spacing:0.08em;text-align:center;padding:0.5rem 1rem;}
+  .wm-foot a{color:#EDD5CC;text-decoration:none;}
+  body{-webkit-user-select:none;-moz-user-select:none;user-select:none;}
+</style>
+
+<div class="wm-banner">
+  <div class="wm-left">
+    <div class="wm-lock">🔒</div>
+    <span>This is a <strong>DEMO PREVIEW</strong> — designed exclusively for Hair Couture Kenya. Not for redistribution.</span>
+  </div>
+  <a href="https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Hair%20Couture%20Kenya%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%95" target="_blank" class="wm-cta">Claim Your Site →</a>
+</div>
+<div class="wm-layer" id="wmL"></div>
+<button class="wm-tab" onclick="window.open('https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Hair%20Couture%20Kenya%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%95','_blank')">🔒 Demo Preview — Not Live</button>
+<div class="wm-foot">🔒 Protected Demo &nbsp;·&nbsp; To purchase: <a href="https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Hair%20Couture%20Kenya%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%95" target="_blank">WhatsApp +254 745 882 043</a></div>
+<script>
+(function(){var l=document.getElementById('wmL');var cols=Math.ceil(window.innerWidth/300)+2;var rows=Math.ceil(window.innerHeight/160)+14;for(var r=0;r<rows;r++){for(var c=0;c<cols;c++){var e=document.createElement('div');e.className='wm-txt';e.textContent='🔒 DEMO PREVIEW · NOT FOR REDISTRIBUTION';e.style.left=(c*320-80)+'px';e.style.top=(r*160-80)+'px';l.appendChild(e);}}})();
+document.addEventListener('contextmenu',function(e){e.preventDefault();});
+document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&['s','u','p'].includes(e.key)){e.preventDefault();window.open('https://wa.me/254745882043?text=Hi!%20I%20saw%20the%20demo%20website%20you%20built%20for%20Hair%20Couture%20Kenya%20and%20I%27m%20interested%20in%20purchasing%20it%20%F0%9F%92%95','_blank');}});
+</script>
+</body>
+</html>
